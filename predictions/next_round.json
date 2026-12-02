@@ -1,194 +1,194 @@
 {
- "results_up_to": "2026-11-27",
+ "results_up_to": "2026-12-01",
  "matches": [
   {
-   "kickoff": "2026-11-28T15:00:00+00:00",
-   "round": 12,
-   "home": "Leeds",
-   "away": "Coventry",
-   "pH": 0.6552,
-   "pD": 0.2037,
-   "pA": 0.1412,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-11-28T15:00:00+00:00",
-   "round": 12,
-   "home": "Man United",
-   "away": "Brentford",
-   "pH": 0.4383,
-   "pD": 0.2599,
-   "pA": 0.3018,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-11-28T17:30:00+00:00",
-   "round": 12,
-   "home": "Ipswich",
-   "away": "Aston Villa",
-   "pH": 0.2116,
-   "pD": 0.2286,
-   "pA": 0.5598,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-11-29T12:00:00+00:00",
-   "round": 12,
-   "home": "Everton",
-   "away": "Liverpool",
-   "pH": 0.2075,
-   "pD": 0.2377,
-   "pA": 0.5549,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-11-29T14:05:00+00:00",
-   "round": 12,
-   "home": "Brighton",
-   "away": "Newcastle",
-   "pH": 0.6553,
-   "pD": 0.2027,
-   "pA": 0.142,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-11-29T14:05:00+00:00",
-   "round": 12,
-   "home": "Fulham",
-   "away": "Bournemouth",
-   "pH": 0.3652,
-   "pD": 0.2824,
-   "pA": 0.3525,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-11-29T14:05:00+00:00",
-   "round": 12,
-   "home": "Crystal Palace",
-   "away": "Hull",
-   "pH": 0.4458,
-   "pD": 0.2538,
-   "pA": 0.3004,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-11-29T14:05:00+00:00",
-   "round": 12,
-   "home": "Sunderland",
-   "away": "Tottenham",
-   "pH": 0.2169,
-   "pD": 0.2752,
-   "pA": 0.5078,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-11-29T16:30:00+00:00",
-   "round": 12,
-   "home": "Arsenal",
-   "away": "Man City",
-   "pH": 0.5761,
-   "pD": 0.2533,
-   "pA": 0.1706,
-   "odds": true
-  },
-  {
-   "kickoff": "2026-12-01T20:00:00+00:00",
+   "kickoff": "2026-12-02T19:30:00+00:00",
    "round": 13,
-   "home": "Coventry",
-   "away": "Ipswich",
-   "pH": 0.4728,
-   "pD": 0.2614,
-   "pA": 0.2659,
-   "odds": false
+   "home": "Hull",
+   "away": "Nott'm Forest",
+   "pH": 0.2232,
+   "pD": 0.272,
+   "pA": 0.5048,
+   "odds": true
   },
   {
    "kickoff": "2026-12-02T19:30:00+00:00",
    "round": 13,
    "home": "Man City",
    "away": "Leeds",
-   "pH": 0.6625,
-   "pD": 0.2068,
-   "pA": 0.1307,
-   "odds": false
-  },
-  {
-   "kickoff": "2026-12-02T19:30:00+00:00",
-   "round": 13,
-   "home": "Hull",
-   "away": "Nott'm Forest",
-   "pH": 0.3936,
-   "pD": 0.273,
-   "pA": 0.3334,
-   "odds": false
-  },
-  {
-   "kickoff": "2026-12-02T19:30:00+00:00",
-   "round": 13,
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "pH": 0.6475,
-   "pD": 0.214,
-   "pA": 0.1384,
-   "odds": false
+   "pH": 0.6008,
+   "pD": 0.2301,
+   "pA": 0.169,
+   "odds": true
   },
   {
    "kickoff": "2026-12-02T19:30:00+00:00",
    "round": 13,
    "home": "Chelsea",
    "away": "Crystal Palace",
-   "pH": 0.5451,
-   "pD": 0.2418,
-   "pA": 0.2131,
-   "odds": false
+   "pH": 0.62,
+   "pD": 0.212,
+   "pA": 0.168,
+   "odds": true
   },
   {
-   "kickoff": "2026-12-02T20:15:00+00:00",
+   "kickoff": "2026-12-02T19:30:00+00:00",
    "round": 13,
-   "home": "Newcastle",
-   "away": "Man United",
-   "pH": 0.424,
-   "pD": 0.2529,
-   "pA": 0.3231,
-   "odds": false
-  },
-  {
-   "kickoff": "2026-12-02T20:15:00+00:00",
-   "round": 13,
-   "home": "Aston Villa",
-   "away": "Everton",
-   "pH": 0.4868,
-   "pD": 0.2545,
-   "pA": 0.2587,
-   "odds": false
-  },
-  {
-   "kickoff": "2026-12-02T20:15:00+00:00",
-   "round": 13,
-   "home": "Brentford",
-   "away": "Arsenal",
-   "pH": 0.2229,
-   "pD": 0.2483,
-   "pA": 0.5289,
-   "odds": false
+   "home": "Liverpool",
+   "away": "Sunderland",
+   "pH": 0.7362,
+   "pD": 0.1624,
+   "pA": 0.1014,
+   "odds": true
   },
   {
    "kickoff": "2026-12-02T20:15:00+00:00",
    "round": 13,
    "home": "Bournemouth",
    "away": "Brighton",
-   "pH": 0.4631,
-   "pD": 0.2493,
-   "pA": 0.2876,
-   "odds": false
+   "pH": 0.4798,
+   "pD": 0.2711,
+   "pA": 0.2491,
+   "odds": true
+  },
+  {
+   "kickoff": "2026-12-02T20:15:00+00:00",
+   "round": 13,
+   "home": "Aston Villa",
+   "away": "Everton",
+   "pH": 0.4706,
+   "pD": 0.2656,
+   "pA": 0.2638,
+   "odds": true
+  },
+  {
+   "kickoff": "2026-12-02T20:15:00+00:00",
+   "round": 13,
+   "home": "Newcastle",
+   "away": "Man United",
+   "pH": 0.4203,
+   "pD": 0.262,
+   "pA": 0.3177,
+   "odds": true
+  },
+  {
+   "kickoff": "2026-12-02T20:15:00+00:00",
+   "round": 13,
+   "home": "Brentford",
+   "away": "Arsenal",
+   "pH": 0.2289,
+   "pD": 0.2557,
+   "pA": 0.5154,
+   "odds": true
   },
   {
    "kickoff": "2026-12-03T20:00:00+00:00",
    "round": 13,
    "home": "Tottenham",
    "away": "Fulham",
-   "pH": 0.4384,
-   "pD": 0.2749,
-   "pA": 0.2866,
+   "pH": 0.6012,
+   "pD": 0.2346,
+   "pA": 0.1642,
+   "odds": true
+  },
+  {
+   "kickoff": "2026-12-05T12:30:00+00:00",
+   "round": 14,
+   "home": "Chelsea",
+   "away": "Liverpool",
+   "pH": 0.2788,
+   "pD": 0.2612,
+   "pA": 0.4601,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-05T15:00:00+00:00",
+   "round": 14,
+   "home": "Man United",
+   "away": "Coventry",
+   "pH": 0.5076,
+   "pD": 0.2373,
+   "pA": 0.255,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-05T15:00:00+00:00",
+   "round": 14,
+   "home": "Bournemouth",
+   "away": "Hull",
+   "pH": 0.5596,
+   "pD": 0.2369,
+   "pA": 0.2035,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-05T15:00:00+00:00",
+   "round": 14,
+   "home": "Leeds",
+   "away": "Ipswich",
+   "pH": 0.6798,
+   "pD": 0.2031,
+   "pA": 0.117,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-05T15:00:00+00:00",
+   "round": 14,
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "pH": 0.6211,
+   "pD": 0.2185,
+   "pA": 0.1604,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-05T17:30:00+00:00",
+   "round": 14,
+   "home": "Nott'm Forest",
+   "away": "Brighton",
+   "pH": 0.3493,
+   "pD": 0.2618,
+   "pA": 0.3889,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-05T20:00:00+00:00",
+   "round": 14,
+   "home": "Brentford",
+   "away": "Man City",
+   "pH": 0.3265,
+   "pD": 0.2545,
+   "pA": 0.4189,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-06T14:00:00+00:00",
+   "round": 14,
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "pH": 0.4823,
+   "pD": 0.2554,
+   "pA": 0.2622,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-06T14:00:00+00:00",
+   "round": 14,
+   "home": "Everton",
+   "away": "Fulham",
+   "pH": 0.4211,
+   "pD": 0.2663,
+   "pA": 0.3126,
+   "odds": false
+  },
+  {
+   "kickoff": "2026-12-06T16:30:00+00:00",
+   "round": 14,
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "pH": 0.1984,
+   "pD": 0.2606,
+   "pA": 0.5409,
    "odds": false
   }
  ]
