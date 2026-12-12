@@ -6,100 +6,100 @@
    "round": 15,
    "home": "Liverpool",
    "away": "Leeds",
-   "pH": 0.5308,
-   "pD": 0.2479,
-   "pA": 0.2213,
-   "odds": false
+   "pH": 0.5131,
+   "pD": 0.2628,
+   "pA": 0.2242,
+   "odds": true
   },
   {
    "kickoff": "2026-12-12T15:00:00+00:00",
    "round": 15,
    "home": "Fulham",
    "away": "Brentford",
-   "pH": 0.3557,
-   "pD": 0.2642,
-   "pA": 0.3801,
-   "odds": false
+   "pH": 0.3314,
+   "pD": 0.2773,
+   "pA": 0.3914,
+   "odds": true
   },
   {
    "kickoff": "2026-12-12T15:00:00+00:00",
    "round": 15,
    "home": "Ipswich",
    "away": "Newcastle",
-   "pH": 0.199,
-   "pD": 0.2392,
-   "pA": 0.5618,
-   "odds": false
+   "pH": 0.2162,
+   "pD": 0.2401,
+   "pA": 0.5437,
+   "odds": true
   },
   {
    "kickoff": "2026-12-12T17:30:00+00:00",
    "round": 15,
    "home": "Man City",
    "away": "Chelsea",
-   "pH": 0.6647,
-   "pD": 0.2029,
-   "pA": 0.1324,
-   "odds": false
+   "pH": 0.6234,
+   "pD": 0.2148,
+   "pA": 0.1619,
+   "odds": true
   },
   {
    "kickoff": "2026-12-13T14:00:00+00:00",
    "round": 15,
    "home": "Sunderland",
    "away": "Nott'm Forest",
-   "pH": 0.3574,
-   "pD": 0.2684,
-   "pA": 0.3742,
-   "odds": false
+   "pH": 0.2434,
+   "pD": 0.2957,
+   "pA": 0.4609,
+   "odds": true
   },
   {
    "kickoff": "2026-12-13T14:00:00+00:00",
    "round": 15,
    "home": "Brighton",
    "away": "Everton",
-   "pH": 0.5917,
-   "pD": 0.2269,
-   "pA": 0.1814,
-   "odds": false
+   "pH": 0.5842,
+   "pD": 0.236,
+   "pA": 0.1799,
+   "odds": true
   },
   {
    "kickoff": "2026-12-13T14:00:00+00:00",
    "round": 15,
    "home": "Arsenal",
    "away": "Bournemouth",
-   "pH": 0.6785,
-   "pD": 0.2119,
-   "pA": 0.1096,
-   "odds": false
+   "pH": 0.6611,
+   "pD": 0.2223,
+   "pA": 0.1166,
+   "odds": true
   },
   {
    "kickoff": "2026-12-13T16:30:00+00:00",
    "round": 15,
    "home": "Coventry",
    "away": "Aston Villa",
-   "pH": 0.2456,
-   "pD": 0.2559,
-   "pA": 0.4984,
-   "odds": false
+   "pH": 0.2381,
+   "pD": 0.2543,
+   "pA": 0.5076,
+   "odds": true
   },
   {
    "kickoff": "2026-12-13T19:00:00+00:00",
    "round": 15,
    "home": "Crystal Palace",
    "away": "Man United",
-   "pH": 0.3091,
-   "pD": 0.2403,
-   "pA": 0.4506,
-   "odds": false
+   "pH": 0.2801,
+   "pD": 0.2463,
+   "pA": 0.4736,
+   "odds": true
   },
   {
    "kickoff": "2026-12-14T20:00:00+00:00",
    "round": 15,
    "home": "Hull",
    "away": "Tottenham",
-   "pH": 0.3806,
-   "pD": 0.2888,
-   "pA": 0.3306,
-   "odds": false
+   "pH": 0.162,
+   "pD": 0.25,
+   "pA": 0.588,
+   "odds": true
   }
  ]
 }
