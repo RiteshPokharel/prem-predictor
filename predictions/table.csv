@@ -1,21 +1,21 @@
 Team,Pos,P,W,D,L,GF,GA,GD,Pts,Elo,xG for,xG against,Form,Last5
-Arsenal,1,15,10,4,1,25,12,13,34,1667,1.8,0.94,DDDDW,A Newcastle 2-2|H Man City 2-2|A Brentford 1-1|A Tottenham 1-1|H Bournemouth 4-1
-Man City,2,15,8,4,3,30,20,10,28,1634,1.94,1.36,DDWDD,H Fulham 1-1|A Arsenal 2-2|H Leeds 2-0|A Brentford 1-1|H Chelsea 3-3
-Brighton,3,15,8,3,4,28,11,17,27,1559,1.88,1.34,LLDDW,A Hull 0-2|H Newcastle 0-1|A Bournemouth 0-0|A Nott'm Forest 0-0|H Everton 2-1
-Liverpool,4,15,7,5,3,21,15,6,26,1568,1.74,1.41,WDWLD,H Man United 4-0|A Everton 1-1|H Sunderland 2-1|A Chelsea 0-3|H Leeds 0-0
-Brentford,5,15,6,7,2,28,13,15,25,1560,1.63,1.75,WWDDW,H Everton 4-0|A Man United 4-0|H Arsenal 1-1|H Man City 1-1|A Fulham 2-0
-Hull,6,15,6,6,3,21,14,7,24,1505,1.12,1.47,WWDWW,H Brighton 2-0|A Crystal Palace 3-2|H Nott'm Forest 1-1|A Bournemouth 2-0|H Tottenham 2-0
-Leeds,7,15,6,6,3,19,12,7,24,1512,1.38,1.34,WWLWD,A Chelsea 4-1|H Coventry 3-0|A Man City 0-2|H Ipswich 2-1|A Liverpool 0-0
-Chelsea,8,15,7,2,6,30,27,3,23,1516,1.34,1.65,LLWWD,H Leeds 1-4|A Nott'm Forest 2-3|H Crystal Palace 2-1|H Liverpool 3-0|A Man City 3-3
-Aston Villa,9,15,5,7,3,27,23,4,22,1535,1.54,1.51,DDWDW,H Sunderland 0-0|A Ipswich 2-2|H Everton 2-1|H Crystal Palace 3-3|A Coventry 6-0
-Newcastle,10,15,6,4,5,21,20,1,22,1506,1.31,1.46,DWWLW,H Arsenal 2-2|A Brighton 1-0|H Man United 2-1|H Sunderland 0-1|A Ipswich 3-0
-Bournemouth,11,15,6,4,5,21,21,0,22,1528,1.74,1.36,WWDLL,H Nott'm Forest 2-0|A Fulham 2-1|H Brighton 0-0|H Hull 0-2|A Arsenal 1-4
-Tottenham,12,15,5,5,5,16,15,1,20,1468,1.31,0.99,WWDDL,H Ipswich 2-0|A Sunderland 2-0|H Fulham 1-1|H Arsenal 1-1|A Hull 0-2
-Everton,13,15,4,6,5,17,21,-4,18,1471,1.37,1.53,LDLDL,A Brentford 0-4|H Liverpool 1-1|A Aston Villa 1-2|H Fulham 2-2|A Brighton 1-2
-Nott'm Forest,14,15,3,6,6,15,20,-5,15,1480,1.59,1.54,LWDDD,A Bournemouth 0-2|H Chelsea 3-2|A Hull 1-1|H Brighton 0-0|A Sunderland 2-2
-Coventry,15,15,5,0,10,16,33,-17,15,1387,1.09,1.75,WLWLL,H Crystal Palace 3-2|A Leeds 0-3|H Ipswich 2-0|A Man United 1-3|H Aston Villa 0-6
-Fulham,16,15,2,7,6,15,20,-5,13,1467,1.39,1.46,DLDDL,A Man City 1-1|H Bournemouth 1-2|A Tottenham 1-1|A Everton 2-2|H Brentford 0-2
-Sunderland,17,15,3,4,8,12,23,-11,13,1439,1.3,1.52,DLLWD,A Aston Villa 0-0|H Tottenham 0-2|A Liverpool 1-2|A Newcastle 1-0|H Nott'm Forest 2-2
-Ipswich,18,15,3,3,9,18,31,-13,12,1355,1.06,1.79,LDLLL,A Tottenham 0-2|H Aston Villa 2-2|A Coventry 0-2|A Leeds 1-2|H Newcastle 0-3
-Man United,19,15,2,5,8,19,32,-13,11,1476,1.9,1.8,LLLWL,A Liverpool 0-4|H Brentford 0-4|A Newcastle 1-2|H Coventry 3-1|A Crystal Palace 1-2
-Crystal Palace,20,15,3,2,10,20,36,-16,11,1419,1.36,2.07,LLLDW,A Coventry 2-3|H Hull 2-3|A Chelsea 1-2|A Aston Villa 3-3|H Man United 2-1
+Arsenal,1,16,11,4,1,28,14,14,37,1670,1.83,1.03,DDDWW,H Man City 2-2|A Brentford 1-1|A Tottenham 1-1|H Bournemouth 4-1|H Man United 3-2
+Man City,2,16,9,4,3,32,21,11,31,1637,1.97,1.25,DWDDW,A Arsenal 2-2|H Leeds 2-0|A Brentford 1-1|H Chelsea 3-3|H Hull 2-1
+Brighton,3,16,9,3,4,32,11,21,30,1565,1.94,1.39,LDDWW,H Newcastle 0-1|A Bournemouth 0-0|A Nott'm Forest 0-0|H Everton 2-1|H Ipswich 4-0
+Liverpool,4,16,8,5,3,23,16,7,29,1572,1.76,1.36,DWLDW,A Everton 1-1|H Sunderland 2-1|A Chelsea 0-3|H Leeds 0-0|H Tottenham 2-1
+Leeds,5,16,7,6,3,22,12,10,27,1522,1.53,1.28,WLWDW,H Coventry 3-0|A Man City 0-2|H Ipswich 2-1|A Liverpool 0-0|H Fulham 3-0
+Brentford,6,16,6,7,3,29,17,12,25,1542,1.63,1.76,WDDWL,A Man United 4-0|H Arsenal 1-1|H Man City 1-1|A Fulham 2-0|H Newcastle 1-4
+Aston Villa,7,16,6,7,3,29,23,6,25,1547,1.56,1.52,DWDWW,A Ipswich 2-2|H Everton 2-1|H Crystal Palace 3-3|A Coventry 6-0|A Chelsea 2-0
+Newcastle,8,16,7,4,5,25,21,4,25,1524,1.35,1.52,WWLWW,A Brighton 1-0|H Man United 2-1|H Sunderland 0-1|A Ipswich 3-0|A Brentford 4-1
+Hull,9,16,6,6,4,22,16,6,24,1502,1.08,1.52,WDWWL,A Crystal Palace 3-2|H Nott'm Forest 1-1|A Bournemouth 2-0|H Tottenham 2-0|A Man City 1-2
+Chelsea,10,16,7,2,7,30,29,1,23,1504,1.39,1.61,LWWDL,A Nott'm Forest 2-3|H Crystal Palace 2-1|H Liverpool 3-0|A Man City 3-3|H Aston Villa 0-2
+Bournemouth,11,16,6,5,5,22,22,0,23,1523,1.76,1.38,WDLLD,A Fulham 2-1|H Brighton 0-0|H Hull 0-2|A Arsenal 1-4|H Coventry 1-1
+Tottenham,12,16,5,5,6,17,17,0,20,1464,1.33,1.03,WDDLL,A Sunderland 2-0|H Fulham 1-1|H Arsenal 1-1|A Hull 0-2|A Liverpool 1-2
+Nott'm Forest,13,16,4,6,6,17,21,-4,18,1486,1.67,1.55,WDDDW,H Chelsea 3-2|A Hull 1-1|H Brighton 0-0|A Sunderland 2-2|H Everton 2-1
+Everton,14,16,4,6,6,18,23,-5,18,1465,1.34,1.61,DLDLL,H Liverpool 1-1|A Aston Villa 1-2|H Fulham 2-2|A Brighton 1-2|A Nott'm Forest 1-2
+Coventry,15,16,5,1,10,17,34,-17,16,1392,1.1,1.76,LWLLD,A Leeds 0-3|H Ipswich 2-0|A Man United 1-3|H Aston Villa 0-6|A Bournemouth 1-1
+Sunderland,16,16,3,5,8,14,25,-11,14,1437,1.32,1.5,LLWDD,H Tottenham 0-2|A Liverpool 1-2|A Newcastle 1-0|H Nott'm Forest 2-2|H Crystal Palace 2-2
+Fulham,17,16,2,7,7,15,23,-8,13,1457,1.35,1.61,LDDLL,H Bournemouth 1-2|A Tottenham 1-1|A Everton 2-2|H Brentford 0-2|A Leeds 0-3
+Crystal Palace,18,16,3,3,10,22,38,-16,12,1421,1.36,2.02,LLDWD,H Hull 2-3|A Chelsea 1-2|A Aston Villa 3-3|H Man United 2-1|A Sunderland 2-2
+Ipswich,19,16,3,3,10,18,35,-17,12,1349,1.12,1.81,DLLLL,H Aston Villa 2-2|A Coventry 0-2|A Leeds 1-2|H Newcastle 0-3|A Brighton 0-4
+Man United,20,16,2,5,9,21,35,-14,11,1473,1.98,1.79,LLWLL,H Brentford 0-4|A Newcastle 1-2|H Coventry 3-1|A Crystal Palace 1-2|A Arsenal 2-3
