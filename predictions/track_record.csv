@@ -10,52 +10,62 @@ Date,Gameweek,Match,Score,Pick,Chance given to result,Correct,Result,Home win,Dr
 2026-11-22,11,Liverpool v Man United,4-0,Home,59%,yes,Home,59%,23%,18%
 2026-11-23,11,Brentford v Everton,4-0,Home,43%,yes,Home,43%,28%,29%
 2026-11-27,12,Nott'm Forest v Chelsea,3-2,Home,42%,yes,Home,42%,27%,32%
-2026-11-28,12,Ipswich v Aston Villa,2-2,Away,23%,no,Draw,19%,23%,58%
 2026-11-28,12,Leeds v Coventry,3-0,Home,56%,yes,Home,56%,25%,19%
+2026-11-28,12,Ipswich v Aston Villa,2-2,Away,23%,no,Draw,19%,23%,58%
 2026-11-28,12,Man United v Brentford,0-4,Home,33%,no,Away,42%,25%,33%
 2026-11-29,12,Crystal Palace v Hull,2-3,Away,47%,yes,Away,28%,26%,47%
-2026-11-29,12,Everton v Liverpool,1-1,Away,26%,no,Draw,30%,26%,44%
-2026-11-29,12,Brighton v Newcastle,0-1,Home,17%,no,Away,61%,22%,17%
-2026-11-29,12,Fulham v Bournemouth,1-2,Away,38%,yes,Away,36%,26%,38%
 2026-11-29,12,Sunderland v Tottenham,0-2,Away,37%,yes,Away,36%,27%,37%
+2026-11-29,12,Fulham v Bournemouth,1-2,Away,38%,yes,Away,36%,26%,38%
+2026-11-29,12,Brighton v Newcastle,0-1,Home,17%,no,Away,61%,22%,17%
+2026-11-29,12,Everton v Liverpool,1-1,Away,26%,no,Draw,30%,26%,44%
 2026-11-29,12,Arsenal v Man City,2-2,Home,23%,no,Draw,60%,23%,17%
 2026-12-01,13,Coventry v Ipswich,2-0,Home,47%,yes,Home,47%,26%,27%
-2026-12-02,13,Man City v Leeds,2-0,Home,66%,yes,Home,66%,21%,13%
-2026-12-02,13,Bournemouth v Brighton,0-0,Home,25%,no,Draw,46%,25%,29%
-2026-12-02,13,Brentford v Arsenal,1-1,Away,25%,no,Draw,22%,25%,53%
-2026-12-02,13,Aston Villa v Everton,2-1,Home,49%,yes,Home,49%,25%,26%
-2026-12-02,13,Newcastle v Man United,2-1,Home,42%,yes,Home,42%,25%,32%
-2026-12-02,13,Chelsea v Crystal Palace,2-1,Home,55%,yes,Home,55%,24%,21%
-2026-12-02,13,Liverpool v Sunderland,2-1,Home,65%,yes,Home,65%,21%,14%
 2026-12-02,13,Hull v Nott'm Forest,1-1,Home,27%,no,Draw,39%,27%,33%
+2026-12-02,13,Man City v Leeds,2-0,Home,66%,yes,Home,66%,21%,13%
+2026-12-02,13,Liverpool v Sunderland,2-1,Home,65%,yes,Home,65%,21%,14%
+2026-12-02,13,Chelsea v Crystal Palace,2-1,Home,55%,yes,Home,55%,24%,21%
+2026-12-02,13,Aston Villa v Everton,2-1,Home,49%,yes,Home,49%,25%,26%
+2026-12-02,13,Brentford v Arsenal,1-1,Away,25%,no,Draw,22%,25%,53%
+2026-12-02,13,Bournemouth v Brighton,0-0,Home,25%,no,Draw,46%,25%,29%
+2026-12-02,13,Newcastle v Man United,2-1,Home,42%,yes,Home,42%,25%,32%
 2026-12-03,13,Tottenham v Fulham,1-1,Home,27%,no,Draw,44%,27%,29%
-2026-12-05,14,Bournemouth v Hull,0-2,Home,20%,no,Away,56%,24%,20%
-2026-12-05,14,Brentford v Man City,1-1,Away,25%,no,Draw,33%,25%,42%
-2026-12-05,14,Nott'm Forest v Brighton,0-0,Away,26%,no,Draw,35%,26%,39%
-2026-12-05,14,Aston Villa v Crystal Palace,3-3,Home,22%,no,Draw,62%,22%,16%
-2026-12-05,14,Leeds v Ipswich,2-1,Home,68%,yes,Home,68%,20%,12%
 2026-12-05,14,Man United v Coventry,3-1,Home,51%,yes,Home,51%,24%,26%
+2026-12-05,14,Leeds v Ipswich,2-1,Home,68%,yes,Home,68%,20%,12%
+2026-12-05,14,Aston Villa v Crystal Palace,3-3,Home,22%,no,Draw,62%,22%,16%
+2026-12-05,14,Nott'm Forest v Brighton,0-0,Away,26%,no,Draw,35%,26%,39%
+2026-12-05,14,Bournemouth v Hull,0-2,Home,20%,no,Away,56%,24%,20%
 2026-12-05,14,Chelsea v Liverpool,3-0,Away,28%,no,Home,28%,26%,46%
-2026-12-06,14,Tottenham v Arsenal,1-1,Away,26%,no,Draw,20%,26%,54%
-2026-12-06,14,Everton v Fulham,2-2,Home,27%,no,Draw,42%,27%,31%
+2026-12-05,14,Brentford v Man City,1-1,Away,25%,no,Draw,33%,25%,42%
 2026-12-06,14,Newcastle v Sunderland,0-1,Home,26%,no,Away,48%,26%,26%
+2026-12-06,14,Everton v Fulham,2-2,Home,27%,no,Draw,42%,27%,31%
+2026-12-06,14,Tottenham v Arsenal,1-1,Away,26%,no,Draw,20%,26%,54%
 2026-12-12,15,Liverpool v Leeds,0-0,Home,26%,no,Draw,51%,26%,22%
 2026-12-12,15,Fulham v Brentford,0-2,Away,39%,yes,Away,33%,28%,39%
-2026-12-12,15,Ipswich v Newcastle,0-3,Away,54%,yes,Away,22%,24%,54%
 2026-12-12,15,Man City v Chelsea,3-3,Home,21%,no,Draw,62%,21%,16%
+2026-12-12,15,Ipswich v Newcastle,0-3,Away,54%,yes,Away,22%,24%,54%
+2026-12-13,15,Brighton v Everton,2-1,Home,58%,yes,Home,58%,24%,18%
+2026-12-13,15,Crystal Palace v Man United,2-1,Away,28%,no,Home,28%,25%,47%
+2026-12-13,15,Arsenal v Bournemouth,4-1,Home,66%,yes,Home,66%,22%,12%
 2026-12-13,15,Sunderland v Nott'm Forest,2-2,Away,30%,no,Draw,24%,30%,46%
 2026-12-13,15,Coventry v Aston Villa,0-6,Away,51%,yes,Away,24%,25%,51%
-2026-12-13,15,Brighton v Everton,2-1,Home,58%,yes,Home,58%,24%,18%
-2026-12-13,15,Arsenal v Bournemouth,4-1,Home,66%,yes,Home,66%,22%,12%
-2026-12-13,15,Crystal Palace v Man United,2-1,Away,28%,no,Home,28%,25%,47%
 2026-12-14,15,Hull v Tottenham,2-0,Away,16%,no,Home,16%,25%,59%
+2026-12-19,16,Liverpool v Tottenham,2-1,Home,48%,yes,Home,48%,27%,25%
 2026-12-19,16,Brentford v Newcastle,1-4,Home,29%,no,Away,45%,26%,29%
 2026-12-19,16,Bournemouth v Coventry,1-1,Home,18%,no,Draw,71%,18%,12%
 2026-12-19,16,Leeds v Fulham,3-0,Home,54%,yes,Home,54%,26%,20%
 2026-12-19,16,Man City v Hull,2-1,Home,76%,yes,Home,76%,14%,10%
-2026-12-19,16,Liverpool v Tottenham,2-1,Home,48%,yes,Home,48%,27%,25%
-2026-12-20,16,Arsenal v Man United,3-2,Home,78%,yes,Home,78%,15%,7%
 2026-12-20,16,Sunderland v Crystal Palace,2-2,Home,28%,no,Draw,44%,28%,28%
 2026-12-20,16,Nott'm Forest v Everton,2-1,Home,43%,yes,Home,43%,29%,28%
+2026-12-20,16,Arsenal v Man United,3-2,Home,78%,yes,Home,78%,15%,7%
 2026-12-20,16,Brighton v Ipswich,4-0,Home,74%,yes,Home,74%,16%,10%
 2026-12-21,16,Chelsea v Aston Villa,0-2,Home,28%,no,Away,47%,26%,28%
+2026-12-26,17,Aston Villa v Leeds,2-0,Home,42%,yes,Home,42%,29%,29%
+2026-12-26,17,Tottenham v Bournemouth,1-0,Home,48%,yes,Home,48%,28%,24%
+2026-12-26,17,Everton v Sunderland,0-2,Home,24%,no,Away,49%,27%,24%
+2026-12-26,17,Fulham v Brighton,0-4,Away,50%,yes,Away,24%,26%,50%
+2026-12-26,17,Ipswich v Brentford,0-0,Away,21%,no,Draw,20%,21%,60%
+2026-12-26,17,Hull v Liverpool,1-1,Away,22%,no,Draw,17%,22%,61%
+2026-12-26,17,Newcastle v Man City,1-2,Away,49%,yes,Away,26%,25%,49%
+2026-12-27,17,Coventry v Chelsea,1-3,Away,62%,yes,Away,17%,20%,62%
+2026-12-27,17,Man United v Nott'm Forest,2-0,Home,47%,yes,Home,47%,25%,27%
+2026-12-27,17,Crystal Palace v Arsenal,1-1,Away,15%,no,Draw,11%,15%,74%
